@@ -1,0 +1,11 @@
+[package]
+name = "ravage-store"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+description = "ravage store: the engagement workspace layout and the append-only, hash-chained decision/event log. The store is the only writer of record."
+
+[dependencies]
+ravage-core = { path = "../ravage-core" }
+serde_json.workspace = true

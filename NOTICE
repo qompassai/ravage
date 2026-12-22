@@ -1,0 +1,16 @@
+ravage
+Copyright (c) 2026 Qompass AI
+
+This product is an original work of Qompass AI, developed clean-room
+under the estate's parity-or-better rule: behaviour, architecture,
+schemas, and contracts were re-implemented in Rust from a read-only
+census of the upstream Decepticon project (BitterSecurity/Decepticon,
+Apache License 2.0). No upstream code is included. Upstream is the
+specification of record, not a source.
+
+Data artefacts that are facts rather than expression — MITRE ATT&CK
+technique identifiers, CVSS scoring rules, and the Rules of
+Engagement field semantics — are adopted as facts with provenance
+recorded in docs/CENSUS.md.
+
+Licensed under the Apache License, Version 2.0 (see LICENSE).

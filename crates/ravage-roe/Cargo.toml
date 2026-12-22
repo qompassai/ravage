@@ -1,0 +1,11 @@
+[package]
+name = "ravage-roe"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+description = "ravage authorization gate: the pure, total decide() over an approved RoE, and the deterministic compiler from an RoE to the sandbox policy (nftables ruleset + unit restrictions), hash-bound to the document."
+
+[dependencies]
+ravage-core = { path = "../ravage-core" }
+serde.workspace = true
